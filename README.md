@@ -296,6 +296,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.make.com/favicon.ico" height="14"/> [Make](https://github.com/integromat/make-mcp-server)<sup><sup>⭐</sup></sup> - Turn Make scenarios into callable tools for AI assistants.
 - <img src="https://www.taskade.com/favicon.ico" height="14"/> [Taskade MCP](https://github.com/taskade/mcp)<sup><sup>⭐</sup></sup> - Official Taskade MCP server + OpenAPI → MCP codegen to build AI agent tools from any API and connect Taskade to Claude, Cursor, and more.
+- <img src="https://avatars.githubusercontent.com/u/367516124?s=200&v=4" height="14"/> [AgentCoffeeBreak](https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin) - Hosted MCP server that takes waiting off the agent's session: durable timers and wake-up calls, page and on-chain change watches, scheduled URL reports, and shared web fetch. First 5 jobs free, then pay-per-job in USDC via x402.
 
 <br />
 
